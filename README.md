@@ -1,4 +1,4 @@
-### 2024 Crab stock assessment
+### 2024 Welsh crab stock assessment
 This repository contains code used for the 2024 exploratory stock assessment work (data processing and assessment model fitting using Stock Synthesis (SS3)) for the Welsh stock of edible (brown) crab (*Cancer pagurus*).
 
 ##### Time series of the spawning stock biomass (SSB), fishing mortality (F), relative SSB and F with Bmsy and Fsmy, recruitment, and landings of the Welsh crab stock during 1962–2024.
